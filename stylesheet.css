@@ -163,6 +163,20 @@ main {
     margin-top: 60px;
 }
 
+#stand {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(139, 0, 0, 0.7);
+    color: white;
+    margin-top: 30px;
+    margin-bottom: -30px;
+}
+
+    body.darkmode #stand {
+        border: 1px solid white;
+    }
+
 #muffins img:nth-of-type(1):not(a img, h3 img), 
 #kuchen img:nth-of-type(1):not(#fremde-apps img, #domainblock img, a img, h3 img),
 #torte img:nth-of-type(1):not(a img, h3 img) {
